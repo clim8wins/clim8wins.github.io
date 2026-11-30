@@ -1,0 +1,11 @@
+Renewables supplied about 90% of the growth in US electricity generation from January to September 2026, lifting their share to 27.6% from 25.7%, based on Energy Information Administration (EIA) data. Solar led, adding 56 TWh. The catch: coal fell 37 TWh but gas rose 41, so total fossil generation was slightly higher (+0.3%) and still supplied 55.7%. The 2026 figures are preliminary.
+
+Sources:
+SolarQuarter (Nov 30) — https://solarquarter.com/2026/11/30/u-s-renewable-energy-and-battery-storage-add-62-3-gw-outpacing-fossil-fuels-in-2026/
+EIA Table 1.1 — https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01
+EIA Table 1.1.A — https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01_a
+EIA Table 6.1 — https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_01
+
+Photos: cover by AllTheUsernamesAreInUse / Wikimedia Commons (CC0), a solar farm near Mead, Nebraska, July 2026; slide 3 by U.S. Fish and Wildlife Service, Midwest Region (public domain), wind turbines in North Dakota, October 2024.
+
+#Clim8Wins #ClimateOptimism #RenewableEnergy #SolarPower #CleanEnergy
