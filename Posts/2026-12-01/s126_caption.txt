@@ -1,0 +1,12 @@
+A 240 MWh battery has been switched on for the first time at Uskmouth, a former coal-fired power station site near Newport, Wales. Batteries charge when electricity is cheap, which in Britain has often meant solar-rich afternoons in spring and summer and winter nights, when wind can lower prices, so they can put more renewable power to use. Developer Ampeak Energy expects full commercial operation between January and March 2027. The caveats: test flows were small, and it charges from the grid, so it stores whatever mix is on the system, including gas.
+
+Sources:
+Ampeak Energy (Nov 30) — https://ampeak.energy/ampeaks-flagship-aw1-battery-project-achieves-first-energisation/
+ESS News (Sep 24, 2025) — https://www.ess-news.com/2025/09/24/ampeak-energy-breaks-ground-first-240-mwh-aw1-project-at-uskmouth-in-uk/
+Nation.Cymru (Nov 13) — https://nation.cymru/news/all-55-batteries-installed-at-new-energy-storage-facility/
+RenewableUK (Oct 21) — https://www.renewableuk.com/energypulse/blog/stacking-up-the-storage-where-the-uk-battery-market-stands-in-2026/
+Modo Energy (Sep 2023) — https://modoenergy.com/research/en/10203
+
+Photos: cover by Paul Farmer / geograph.org.uk via Wikimedia Commons (CC BY-SA 2.0), Uskmouth power station, April 2025; slide 3 by Kecko / Wikimedia Commons (CC BY 2.0), a different battery storage site in Rheineck, Switzerland, June 2024.
+
+#Clim8Wins #ClimateOptimism #CleanEnergy #BatteryStorage #Wales
