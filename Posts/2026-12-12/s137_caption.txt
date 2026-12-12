@@ -1,8 +1,9 @@
-South Africa has reached commercial close on seven clean power projects: five solar farms totalling 1,040 MW and two battery projects totalling 200 MW, with about R20.4 billion of investment. That matters in a country where fossil fuels, mostly coal, made about 83% of electricity in 2025. The government expects the projects to support about 4,800 job-years. The caveats: nothing is built yet, the solar plants aren't due until February 2029, and the same announcement opened a new round of gas power procurement. Still, it's a concrete step toward more solar and storage on a coal-heavy grid.
+South Africa has reached commercial close on seven clean power projects: five solar farms totalling 1,040 MW and two battery projects totalling 200 MW, with about R20.4 billion (about US$1.2 billion) of investment. That matters in a country where fossil fuels, mostly coal, made about 83% of electricity in 2025. The government expects the projects to support about 4,800 job-years. The caveats: nothing is built yet, the solar plants aren't due until February 2029, and the same announcement opened a new round of gas power procurement. Still, it's a concrete step toward more solar and storage on a coal-heavy grid.
 
 Sources:
 South African government, Minister Ramokgopa media briefing (Dec 10) — https://www.gov.za/news/speeches/minister-kgosientsho-ramokgopa-media-briefing-key-energy-procurement-milestones-10
 Ember, South Africa electricity profile — https://ember-energy.org/countries-and-regions/south-africa/
+South African Reserve Bank, exchange rate on Dec 11 (R17.55 to US$1) — https://www.resbank.co.za/en/home/what-we-do/statistics/key-statistics/current-market-rates
 
 Photos (via Wikimedia Commons) show Khi Solar One, an existing solar thermal plant near Upington, not one of the new projects. Cover by Hp.Baumeler (CC BY-SA 4.0), 2016. Slide 3 by Bernard DUPONT (CC BY-SA 2.0), 2021.
 
