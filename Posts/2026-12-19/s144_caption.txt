@@ -1,0 +1,11 @@
+Italy has now awarded 26 GWh of grid battery storage in two auctions: 10 GWh in September 2025 for delivery in 2028, and 16 GWh on 24 November for 2029. Bids for the latest round came to nearly three times the capacity sought, and the average price fell 12% to €11,382 per MWh per year (about $12,180, at €1 = $1.0704, ECB, 18 Dec). For scale, Italy had roughly 7.4 GWh of large grid-scale batteries in June. None of the new capacity is built yet, and new installations overall fell 58% in the year to June, mainly home batteries.
+
+Sources:
+pv magazine, second MACSE auction (Nov 25) — https://www.pv-magazine.com/2026/11/25/italy-awards-16-gwh-of-battery-storage-in-second-auction/
+pv magazine, storage in Italy (Dec 19) — https://www.pv-magazine.com/2026/12/19/storage-takes-center-stage-in-italy/
+ESS News, citing Anie (Sep 11) — https://www.ess-news.com/2026/09/11/italys-storage-market-shrinks-58-in-12-months-as-installations-slow/
+Ember (Nov 26) — https://ember-energy.org/latest-insights/energy-storage-can-help-cut-italys-power-prices
+
+Photos (via Wikimedia Commons). Cover: solar panels in Romagnano, Emilia-Romagna, Italy, June 2026, by Julian Lupyan (CC0). Slide 3: stand-in image of a battery storage station in Rheineck, Switzerland, 2024, by Kecko (CC BY 2.0), not an Italian site.
+
+#Clim8Wins #ClimateOptimism #CleanEnergy #EnergyStorage #Italy
